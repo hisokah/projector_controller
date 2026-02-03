@@ -1,0 +1,14 @@
+{
+  "log_max_lines": 1000,
+  "log_level": "INFO",
+  "timeout": 5,
+  "retry_count": 3,
+  "scan_threads": 20,
+  "check_interval": 60,
+  "notify_enable": true,
+  "thresholds": {
+    "consecutive_errors": 3,
+    "response_time": 3.0,
+    "lamp_hours": 2000
+  }
+}
